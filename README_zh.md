@@ -1,5 +1,9 @@
 # Mini-OSMD
 
+> **本仓库已归档。** 后续开发在 [lizouzt/opensheetmusicdisplay](https://github.com/lizouzt/opensheetmusicdisplay)（OpenSheetMusicDisplay 的 fork，支持 MusicXML 4.0 / 4.1）。这里不再更新。
+>
+> **Archived.** Development continues at [lizouzt/opensheetmusicdisplay](https://github.com/lizouzt/opensheetmusicdisplay). This repository is no longer updated.
+
 一个基于浏览器运行的轻量级 MusicXML 渲染器，灵感来源于 OpenSheetMusicDisplay。
 
 [English Documentation](./README.md)
