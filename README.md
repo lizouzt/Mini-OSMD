@@ -1,8 +1,8 @@
 # Mini-OSMD
 
-> **Archived.** Development continues at [lizouzt/opensheetmusicdisplay](https://github.com/lizouzt/opensheetmusicdisplay), a fork of OpenSheetMusicDisplay with MusicXML 4.0 / 4.1 support. This repository is no longer updated.
+> **No longer maintained.** Development continues at [lizouzt/opensheetmusicdisplay](https://github.com/lizouzt/opensheetmusicdisplay), a fork of OpenSheetMusicDisplay with MusicXML 4.0 / 4.1 support.
 >
-> **本仓库已归档。** 后续开发在 [lizouzt/opensheetmusicdisplay](https://github.com/lizouzt/opensheetmusicdisplay)。这里不再更新。
+> **本仓库不再维护。** 后续开发在 [lizouzt/opensheetmusicdisplay](https://github.com/lizouzt/opensheetmusicdisplay)。
 
 A lightweight, clean-room implementation of a MusicXML renderer for the browser, inspired by OpenSheetMusicDisplay.
 
